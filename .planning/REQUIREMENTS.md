@@ -9,20 +9,20 @@ Requirements for initial release. Each maps to roadmap phases. All are pixel-per
 
 ### Navigation
 
-- [ ] **NAV-01**: Visitor sees a sticky top nav (76px, translucent blur background, bottom hairline) with the 4-square mosaic logo + brand name at any scroll position
-- [ ] **NAV-02**: Visitor can jump to Services / Réalisations / L'atelier via anchor links with CSS smooth scroll
-- [ ] **NAV-03**: Visitor can click the "Demander un devis" CTA in the nav to reach the contact section
-- [ ] **NAV-04**: Below 800px the nav hides section links and keeps only the CTA
+- [x] **NAV-01**: Visitor sees a sticky top nav (76px, translucent blur background, bottom hairline) with the 4-square mosaic logo + brand name at any scroll position
+- [x] **NAV-02**: Visitor can jump to Services / Réalisations / L'atelier via anchor links with CSS smooth scroll
+- [x] **NAV-03**: Visitor can click the "Demander un devis" CTA in the nav to reach the contact section
+- [x] **NAV-04**: Below 800px the nav hides section links and keeps only the CTA
 
 ### Hero
 
-- [ ] **HERO-01**: Visitor sees the editorial hero — serif headline with terracotta italic emphasis on "posé à la main" and a 4/5 portrait photo
-- [ ] **HERO-02**: Visitor sees three meta figures and two CTAs in the hero
-- [ ] **HERO-03**: Hero collapses to a single column below 900px
+- [x] **HERO-01**: Visitor sees the editorial hero — serif headline with terracotta italic emphasis on "posé à la main" and a 4/5 portrait photo
+- [x] **HERO-02**: Visitor sees three meta figures and two CTAs in the hero
+- [x] **HERO-03**: Hero collapses to a single column below 900px
 
 ### Services
 
-- [ ] **SERV-01**: Visitor sees a seamless scrolling marquee (40s loop, CSS-only) listing the 6 services separated by a terracotta ✦
+- [x] **SERV-01**: Visitor sees a seamless scrolling marquee (40s loop, CSS-only) listing the 6 services separated by a terracotta ✦
 - [ ] **SERV-02**: Visitor sees a services grid of 6 numbered cards (mono number, serif title, short description, line-drawn SVG icon) with a hover background state
 - [ ] **SERV-03**: Services grid reflows 3×2 → 2×3 (≤900px) → 1×6 (≤600px)
 

@@ -58,7 +58,7 @@ Plans:
 Plans:
 **Wave 1**
 
-- [ ] 02-01-PLAN.md — LogoMark + Nav + Hero (editorial) + Strip + hero-portrait.svg placeholder
+- [x] 02-01-PLAN.md — LogoMark + Nav + Hero (editorial) + Strip + hero-portrait.svg placeholder
 
 **Wave 2** *(blocked on Wave 1 completion)*
 
@@ -104,6 +104,6 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete    | 2026-05-27 |
-| 2. Static Sections | 0/2 | Not started | - |
+| 2. Static Sections | 1/2 | In progress | - |
 | 3. Interactive Sections | 0/TBD | Not started | - |
 | 4. Production Wiring | 0/TBD | Not started | - |
