@@ -13,6 +13,7 @@ A visitor sees Maxime's work convincingly through the before/after gallery and c
 ### Validated
 
 - ✓ Production toolchain + Terre design system: Next.js 16 (static export) + TS + 3 next/font faces + full ported `globals.css` (854 lines, Terre-only); `npm run build` → `out/index.html` clean — Phase 1
+- ✓ 6 static sections as Server Components (Nav, Hero éditorial, Strip marquee, Services, Stats, Footer) + LogoMark, composed in `page.tsx`, French copy verbatim from prototype — Phase 2 *(visual/responsive confirmation pending end-of-build browser pass)*
 
 ### Active
 
@@ -86,4 +87,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-05-27 after Phase 1 (Foundation) complete*
+*Last updated: 2026-05-27 after Phase 2 (Static Sections) complete*
