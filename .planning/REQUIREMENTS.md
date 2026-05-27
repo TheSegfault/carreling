@@ -23,8 +23,8 @@ Requirements for initial release. Each maps to roadmap phases. All are pixel-per
 ### Services
 
 - [x] **SERV-01**: Visitor sees a seamless scrolling marquee (40s loop, CSS-only) listing the 6 services separated by a terracotta ✦
-- [ ] **SERV-02**: Visitor sees a services grid of 6 numbered cards (mono number, serif title, short description, line-drawn SVG icon) with a hover background state
-- [ ] **SERV-03**: Services grid reflows 3×2 → 2×3 (≤900px) → 1×6 (≤600px)
+- [x] **SERV-02**: Visitor sees a services grid of 6 numbered cards (mono number, serif title, short description, line-drawn SVG icon) with a hover background state
+- [x] **SERV-03**: Services grid reflows 3×2 → 2×3 (≤900px) → 1×6 (≤600px)
 
 ### Gallery (before/after — main section)
 
@@ -37,7 +37,7 @@ Requirements for initial release. Each maps to roadmap phases. All are pixel-per
 
 ### Stats
 
-- [ ] **STAT-01**: Visitor sees four giant serif stat figures with italic terracotta suffixes (180+ chantiers · 8 ans · 10 ans garantie · 48h devis); grid reflows to 2×2 below 800px
+- [x] **STAT-01**: Visitor sees four giant serif stat figures with italic terracotta suffixes (180+ chantiers · 8 ans · 10 ans garantie · 48h devis); grid reflows to 2×2 below 800px
 
 ### Contact
 
@@ -52,7 +52,7 @@ Requirements for initial release. Each maps to roadmap phases. All are pixel-per
 
 ### Footer
 
-- [ ] **FOOT-01**: Visitor sees the footer (black) with copyright and back-to-top / contact links
+- [x] **FOOT-01**: Visitor sees the footer (black) with copyright and back-to-top / contact links
 
 ### SEO & Production
 
@@ -106,10 +106,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | HERO-02 | Phase 2 | Pending |
 | HERO-03 | Phase 2 | Pending |
 | SERV-01 | Phase 2 | Pending |
-| SERV-02 | Phase 2 | Pending |
-| SERV-03 | Phase 2 | Pending |
-| STAT-01 | Phase 2 | Pending |
-| FOOT-01 | Phase 2 | Pending |
+| SERV-02 | Phase 2 | Complete |
+| SERV-03 | Phase 2 | Complete |
+| STAT-01 | Phase 2 | Complete |
+| FOOT-01 | Phase 2 | Complete |
 | GAL-01 | Phase 3 | Pending |
 | GAL-02 | Phase 3 | Pending |
 | GAL-03 | Phase 3 | Pending |
