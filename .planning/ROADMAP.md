@@ -54,7 +54,16 @@ Plans:
   4. Services grid shows 6 numbered cards with SVG icons and hover background; reflows 3×2 → 2×3 → 1×6 at 900/600px
   5. Stats band shows four giant serif figures with terracotta suffixes; reflows to 2×2 at ≤800px; Footer renders with copyright and back-to-top link
 
-**Plans**: TBD
+**Plans**: 2 plans
+Plans:
+**Wave 1**
+
+- [ ] 02-01-PLAN.md — LogoMark + Nav + Hero (editorial) + Strip + hero-portrait.svg placeholder
+
+**Wave 2** *(blocked on Wave 1 completion)*
+
+- [ ] 02-02-PLAN.md — Services + Stats + Footer + compose all into app/page.tsx
+
 **UI hint**: yes
 
 ### Phase 3: Interactive Sections
@@ -95,6 +104,6 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete    | 2026-05-27 |
-| 2. Static Sections | 0/TBD | Not started | - |
+| 2. Static Sections | 0/2 | Not started | - |
 | 3. Interactive Sections | 0/TBD | Not started | - |
 | 4. Production Wiring | 0/TBD | Not started | - |
