@@ -67,7 +67,7 @@ Requirements for initial release. Each maps to roadmap phases. All are pixel-per
 
 ### Build
 
-- [ ] **BUILD-01**: `next build` produces a static export to `out/` with zero errors or warnings (`output: 'export'`, images unoptimized)
+- [x] **BUILD-01**: `next build` produces a static export to `out/` with zero errors or warnings (`output: 'export'`, images unoptimized)
 - [ ] **BUILD-02**: The exported site runs with no server/runtime dependencies and passes a Lighthouse SEO/performance sanity check
 
 ## v2 Requirements
@@ -97,7 +97,7 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| BUILD-01 | Phase 1 | Pending |
+| BUILD-01 | Phase 1 | Complete |
 | NAV-01 | Phase 2 | Pending |
 | NAV-02 | Phase 2 | Pending |
 | NAV-03 | Phase 2 | Pending |
