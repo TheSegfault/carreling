@@ -25,7 +25,10 @@ A full UI-SPEC is already embedded in `docs/superpowers/specs/2026-05-26-site-ma
   2. Page background is `#F2EDE5`, Instrument Serif renders for headings, Geist for body, Geist Mono for labels (visible in browser)
   3. CSS custom properties (`--accent`, `--ink`, `--bg`, etc.) resolve correctly in DevTools
   4. `next/image` with `unoptimized: true` accepts a placeholder image without error
-**Plans**: TBD
+**Plans**: 2 plans
+Plans:
+- [ ] 01-01-PLAN.md — Scaffold Next.js at repo root, configure static export, wire fonts via next/font
+- [ ] 01-02-PLAN.md — Port styles.css to globals.css (Terre only), write page.tsx placeholder, verify build
 **UI hint**: yes
 
 ### Phase 2: Static Sections
@@ -73,7 +76,7 @@ A full UI-SPEC is already embedded in `docs/superpowers/specs/2026-05-26-site-ma
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/TBD | Not started | - |
+| 1. Foundation | 0/2 | Not started | - |
 | 2. Static Sections | 0/TBD | Not started | - |
 | 3. Interactive Sections | 0/TBD | Not started | - |
 | 4. Production Wiring | 0/TBD | Not started | - |
