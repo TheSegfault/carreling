@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <rect width="400" height="500" fill="#DCD2C1"/>
+  <circle cx="200" cy="185" r="72" fill="#B8553A" opacity="0.35"/>
+  <ellipse cx="200" cy="360" rx="120" ry="90" fill="#B8553A" opacity="0.2"/>
+  <text x="200" y="490" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#6B5F52" letter-spacing="3">MAXIME</text>
+</svg>
