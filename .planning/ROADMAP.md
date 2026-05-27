@@ -80,7 +80,17 @@ Plans:
   4. Submitting the form with empty required fields shows inline validation errors; a valid submission POSTs to Web3Forms and replaces the form with the terracotta success screen
   5. Contact section shows four info blocks and a WhatsApp click-to-chat link (`wa.me/41787387983`); form reflows to single column at ≤600px
 
-**Plans**: TBD
+**Plans**: 3 plans
+Plans:
+**Wave 1** *(parallel)*
+
+- [ ] 03-01-PLAN.md — lib/projects.ts + 10 SVG placeholders + Gallery.tsx (slider/tabs/pagination) + wire into page.tsx at #realisations
+- [ ] 03-02-PLAN.md — Contact.tsx (info blocks/WhatsApp/form/validation/Web3Forms/success) + .env.example + wire into page.tsx at #contact
+
+**Wave 2** *(blocked on Wave 1 completion)*
+
+- [ ] 03-03-PLAN.md — Human UAT: visual + interaction verification in browser (slider drag, tab reset, form validation, success screen, responsive reflows)
+
 **UI hint**: yes
 
 ### Phase 4: Production Wiring
@@ -105,5 +115,5 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete    | 2026-05-27 |
 | 2. Static Sections | 2/2 | Complete    | 2026-05-27 |
-| 3. Interactive Sections | 0/TBD | Not started | - |
+| 3. Interactive Sections | 0/3 | Not started | - |
 | 4. Production Wiring | 0/TBD | Not started | - |
