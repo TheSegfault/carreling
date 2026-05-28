@@ -10,7 +10,7 @@ A full UI-SPEC is already embedded in `docs/superpowers/specs/2026-05-26-site-ma
 
 - [x] **Phase 1: Foundation** - Next.js scaffold, design tokens, fonts, shared primitives (completed 2026-05-27)
 - [x] **Phase 2: Static Sections** - Nav, Hero, Services marquee + grid, Stats, Footer (completed 2026-05-27)
-- [ ] **Phase 3: Interactive Sections** - Gallery (slider + tabs + pagination) and Contact form
+- [x] **Phase 3: Interactive Sections** - Gallery (slider + tabs + pagination) and Contact form (completed 2026-05-28)
 - [ ] **Phase 4: Production Wiring** - SEO/schema, legal page, maps/WhatsApp, sitemap/robots, build verification
 
 ## Phase Details
@@ -89,7 +89,7 @@ Plans:
 
 **Wave 2** *(blocked on Wave 1 completion)*
 
-- [ ] 03-03-PLAN.md — Human UAT: visual + interaction verification in browser (slider drag, tab reset, form validation, success screen, responsive reflows)
+- [x] 03-03-PLAN.md — Human UAT: visual + interaction verification in browser (slider drag, tab reset, form validation, success screen, responsive reflows)
 
 **UI hint**: yes
 
@@ -115,5 +115,5 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete    | 2026-05-27 |
 | 2. Static Sections | 2/2 | Complete    | 2026-05-27 |
-| 3. Interactive Sections | 2/3 | In Progress|  |
+| 3. Interactive Sections | 3/3 | Complete    | 2026-05-28 |
 | 4. Production Wiring | 0/TBD | Not started | - |
