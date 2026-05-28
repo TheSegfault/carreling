@@ -28,12 +28,12 @@ Requirements for initial release. Each maps to roadmap phases. All are pixel-per
 
 ### Gallery (before/after — main section)
 
-- [ ] **GAL-01**: Visitor can filter projects by category via pill tabs, active tab styled black/white
-- [ ] **GAL-02**: Visitor can drag a centre handle (mouse + touch) to reveal before vs after via clip-path, value clamped 0–100%
-- [ ] **GAL-03**: Visitor sees a project card with number (NN / 05), serif title, location with pin icon, description, and a meta grid (Surface, Durée, Matière, Finition)
-- [ ] **GAL-04**: Visitor can move between projects via pagination dots and prev/next arrows
-- [ ] **GAL-05**: Changing category resets the displayed project to the first in the filtered list
-- [ ] **GAL-06**: Gallery stage collapses to a single column below 900px
+- [x] **GAL-01**: Visitor can filter projects by category via pill tabs, active tab styled black/white
+- [x] **GAL-02**: Visitor can drag a centre handle (mouse + touch) to reveal before vs after via clip-path, value clamped 0–100%
+- [x] **GAL-03**: Visitor sees a project card with number (NN / 05), serif title, location with pin icon, description, and a meta grid (Surface, Durée, Matière, Finition)
+- [x] **GAL-04**: Visitor can move between projects via pagination dots and prev/next arrows
+- [x] **GAL-05**: Changing category resets the displayed project to the first in the filtered list
+- [x] **GAL-06**: Gallery stage collapses to a single column below 900px
 
 ### Stats
 
@@ -110,12 +110,12 @@ Which phases cover which requirements. Updated during roadmap creation.
 | SERV-03 | Phase 2 | Complete |
 | STAT-01 | Phase 2 | Complete |
 | FOOT-01 | Phase 2 | Complete |
-| GAL-01 | Phase 3 | Pending |
-| GAL-02 | Phase 3 | Pending |
-| GAL-03 | Phase 3 | Pending |
-| GAL-04 | Phase 3 | Pending |
-| GAL-05 | Phase 3 | Pending |
-| GAL-06 | Phase 3 | Pending |
+| GAL-01 | Phase 3 | Complete |
+| GAL-02 | Phase 3 | Complete |
+| GAL-03 | Phase 3 | Complete |
+| GAL-04 | Phase 3 | Complete |
+| GAL-05 | Phase 3 | Complete |
+| GAL-06 | Phase 3 | Complete |
 | CONT-01 | Phase 3 | Pending |
 | CONT-02 | Phase 3 | Pending |
 | CONT-03 | Phase 3 | Pending |
