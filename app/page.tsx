@@ -4,6 +4,7 @@ import Strip from '@/components/Strip';
 import Services from '@/components/Services';
 import Gallery from '@/components/Gallery';
 import Stats from '@/components/Stats';
+import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 
 export default function Home() {
@@ -15,7 +16,7 @@ export default function Home() {
       <Services />
       <Gallery />
       <Stats />
-      {/* Contact — Phase 3 */}
+      <Contact />
       <Footer />
     </>
   );
