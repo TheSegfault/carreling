@@ -15,22 +15,11 @@ A visitor sees Maxime's work convincingly through the before/after gallery and c
 - ✓ Production toolchain + Terre design system: Next.js 16 (static export) + TS + 3 next/font faces + full ported `globals.css` (854 lines, Terre-only); `npm run build` → `out/index.html` clean — Phase 1
 - ✓ 6 static sections as Server Components (Nav, Hero éditorial, Strip marquee, Services, Stats, Footer) + LogoMark, composed in `page.tsx`, French copy verbatim from prototype — Phase 2 *(visual/responsive confirmation pending end-of-build browser pass)*
 - ✓ Interactive Gallery (before/after slider mouse+touch, category tabs, project card + pagination, 5 demo projects with SVG placeholders) and Contact (form + validation + Web3Forms graceful-fallback delivery + success screen + WhatsApp link) as Client Components, wired into `page.tsx` — Phase 3 *(browser interactivity pending end-of-build visual pass)*
+- ✓ Production wiring: full FR SEO metadata (title/description/OG/Twitter/canonical/keywords) + schema.org LocalBusiness JSON-LD + mosaic favicon (`app/icon.svg`) + `sitemap.ts`/`robots.ts` (Next metadata routes, static-export-safe) + `/mentions-legales` FR legal/RGPD page (template, à valider juridiquement) + privacy-friendly Google Maps iframe in Contact. `npm run build` → `out/` clean (8 routes prerendered) — Phase 4 *(end-of-build visual pass pending: 12 browser-UAT items across phases 2–4)*
 
 ### Active
 
-- [ ] Sticky navigation with mosaic logo, section anchors, and a "Demander un devis" CTA
-- [ ] Editorial hero (serif headline, meta figures, portrait photo, two CTAs)
-- [ ] Scrolling services marquee (CSS, seamless loop)
-- [ ] Services grid (6 services, numbered, line-drawn icons, responsive 3×2→2×3→1×6)
-- [ ] Before/after gallery with category tabs, draggable slider comparator (mouse+touch), and project card with pagination — *the main section*
-- [ ] Stats / chiffres band (4 figures)
-- [ ] Dark contact section: business info blocks + validated contact form with success screen
-- [ ] Footer
-- [ ] French SEO (title/meta/OG) + schema.org LocalBusiness + favicon from mosaic logo + sitemap/robots
-- [ ] Contact form delivers email via client-side service (Web3Forms), static-export compatible
-- [ ] Legal / RGPD page (`/mentions-legales`)
-- [ ] Google Maps embed of the atelier + WhatsApp click-to-chat link
-- [ ] Builds to static HTML (`next build` → `out/`) with zero errors, responsive at 900/800/600px
+(All v1 requirements delivered — 30/30. Remaining work = end-of-build consolidated visual confirmation across responsive breakpoints, marquee motion, slider drag, tab reset, form submit, WhatsApp + Maps + favicon + legal page renders.)
 
 ### Out of Scope
 
@@ -88,4 +77,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-05-28 after Phase 3 (Interactive Sections) complete*
+*Last updated: 2026-05-28 after Phase 4 (Production Wiring) complete — milestone v1 shipped (30/30 reqs)*
