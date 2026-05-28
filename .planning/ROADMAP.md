@@ -107,7 +107,16 @@ Plans:
   4. `/mentions-legales` page renders full FR legal/RGPD content with business identity; Google Maps iframe shows atelier location in the contact section
   5. `next build` exits 0, no console errors in the exported site, Lighthouse SEO score ≥ 90
 
-**Plans**: TBD
+**Plans**: 3 plans
+Plans:
+**Wave 1** *(parallel)*
+
+- [ ] 04-01-PLAN.md — SEO metadata + JSON-LD in layout.tsx + favicon SVG + sitemap.ts + robots.ts + .env.example
+- [ ] 04-02-PLAN.md — /mentions-legales Server Component page (7 FR legal sections + Nav + Footer)
+
+**Wave 2** *(blocked on Wave 1 completion)*
+
+- [ ] 04-03-PLAN.md — Google Maps iframe in Contact.tsx + final build smoke (out/ artifact verification + human UAT)
 
 ## Progress
 
@@ -116,4 +125,4 @@ Plans:
 | 1. Foundation | 2/2 | Complete    | 2026-05-27 |
 | 2. Static Sections | 2/2 | Complete    | 2026-05-27 |
 | 3. Interactive Sections | 3/3 | Complete    | 2026-05-28 |
-| 4. Production Wiring | 0/TBD | Not started | - |
+| 4. Production Wiring | 0/3 | Not started | - |
