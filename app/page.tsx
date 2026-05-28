@@ -2,6 +2,7 @@ import Nav from '@/components/Nav';
 import Hero from '@/components/Hero';
 import Strip from '@/components/Strip';
 import Services from '@/components/Services';
+import Gallery from '@/components/Gallery';
 import Stats from '@/components/Stats';
 import Footer from '@/components/Footer';
 
@@ -12,7 +13,7 @@ export default function Home() {
       <Hero />
       <Strip />
       <Services />
-      {/* Gallery — Phase 3 */}
+      <Gallery />
       <Stats />
       {/* Contact — Phase 3 */}
       <Footer />
