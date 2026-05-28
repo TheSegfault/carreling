@@ -56,10 +56,10 @@ Requirements for initial release. Each maps to roadmap phases. All are pixel-per
 
 ### SEO & Production
 
-- [ ] **SEO-01**: Page exposes French `<title>` + meta description + OpenGraph + Twitter card metadata
-- [ ] **SEO-02**: Page embeds schema.org `LocalBusiness` JSON-LD (name, address, phone, email, areaServed Valais)
-- [ ] **SEO-03**: Site emits `sitemap.xml` and `robots.txt` on export
-- [ ] **SEO-04**: Site has a favicon (and apple-touch-icon) derived from the mosaic logo
+- [x] **SEO-01**: Page exposes French `<title>` + meta description + OpenGraph + Twitter card metadata
+- [x] **SEO-02**: Page embeds schema.org `LocalBusiness` JSON-LD (name, address, phone, email, areaServed Valais)
+- [x] **SEO-03**: Site emits `sitemap.xml` and `robots.txt` on export
+- [x] **SEO-04**: Site has a favicon (and apple-touch-icon) derived from the mosaic logo
 
 ### Legal
 
@@ -123,10 +123,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | CONT-05 | Phase 3 | Complete |
 | CONT-06 | Phase 3 | Complete |
 | CONT-08 | Phase 3 | Complete |
-| SEO-01 | Phase 4 | Pending |
-| SEO-02 | Phase 4 | Pending |
-| SEO-03 | Phase 4 | Pending |
-| SEO-04 | Phase 4 | Pending |
+| SEO-01 | Phase 4 | Complete |
+| SEO-02 | Phase 4 | Complete |
+| SEO-03 | Phase 4 | Complete |
+| SEO-04 | Phase 4 | Complete |
 | CONT-07 | Phase 4 | Pending |
 | LEGAL-01 | Phase 4 | Pending |
 | BUILD-02 | Phase 4 | Pending |
