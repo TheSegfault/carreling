@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#B8553A"/>
+  <rect x="0" y="0" width="800" height="4" fill="#FBF8F2" opacity="0.2"/>
+  <text x="400" y="220" font-family="Georgia, serif" font-size="13" letter-spacing="0.2em"
+        text-anchor="middle" fill="#FBF8F2" opacity="0.55">&#65;&#80;&#82;&#200;&#83;</text>
+  <text x="400" y="268" font-family="Georgia, serif" font-size="24" font-style="italic"
+        text-anchor="middle" fill="#FBF8F2" opacity="0.85">&#67;&#114;&#233;&#100;&#101;&#110;&#99;&#101; terrazzo</text>
+</svg>
