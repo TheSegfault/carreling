@@ -41,14 +41,14 @@ Requirements for initial release. Each maps to roadmap phases. All are pixel-per
 
 ### Contact
 
-- [ ] **CONT-01**: Visitor sees the dark contact section with four info blocks (Téléphone, Email, Atelier, Zone)
-- [ ] **CONT-02**: Visitor can fill a contact form with Nom, Email, Téléphone (optional), Message (underline-only inputs, serif typed values)
-- [ ] **CONT-03**: Form validates client-side — Nom required, Email matches `/^[^\s@]+@[^\s@]+\.[^\s@]+$/`, Message required — showing inline errors
-- [ ] **CONT-04**: A successful submit replaces the form with the success screen (round terracotta check mark, serif title, short message)
-- [ ] **CONT-05**: Form delivers the submission by email via Web3Forms (client-side POST, static-export compatible) with a honeypot field for spam
-- [ ] **CONT-06**: Visitor can reach Maxime through a WhatsApp click-to-chat link (`wa.me/41787387983`)
+- [x] **CONT-01**: Visitor sees the dark contact section with four info blocks (Téléphone, Email, Atelier, Zone)
+- [x] **CONT-02**: Visitor can fill a contact form with Nom, Email, Téléphone (optional), Message (underline-only inputs, serif typed values)
+- [x] **CONT-03**: Form validates client-side — Nom required, Email matches `/^[^\s@]+@[^\s@]+\.[^\s@]+$/`, Message required — showing inline errors
+- [x] **CONT-04**: A successful submit replaces the form with the success screen (round terracotta check mark, serif title, short message)
+- [x] **CONT-05**: Form delivers the submission by email via Web3Forms (client-side POST, static-export compatible) with a honeypot field for spam
+- [x] **CONT-06**: Visitor can reach Maxime through a WhatsApp click-to-chat link (`wa.me/41787387983`)
 - [ ] **CONT-07**: Visitor sees a Google Maps embed of the atelier address in the contact section
-- [ ] **CONT-08**: Contact form reflows to a single column below 600px
+- [x] **CONT-08**: Contact form reflows to a single column below 600px
 
 ### Footer
 
@@ -116,13 +116,13 @@ Which phases cover which requirements. Updated during roadmap creation.
 | GAL-04 | Phase 3 | Complete |
 | GAL-05 | Phase 3 | Complete |
 | GAL-06 | Phase 3 | Complete |
-| CONT-01 | Phase 3 | Pending |
-| CONT-02 | Phase 3 | Pending |
-| CONT-03 | Phase 3 | Pending |
-| CONT-04 | Phase 3 | Pending |
-| CONT-05 | Phase 3 | Pending |
-| CONT-06 | Phase 3 | Pending |
-| CONT-08 | Phase 3 | Pending |
+| CONT-01 | Phase 3 | Complete |
+| CONT-02 | Phase 3 | Complete |
+| CONT-03 | Phase 3 | Complete |
+| CONT-04 | Phase 3 | Complete |
+| CONT-05 | Phase 3 | Complete |
+| CONT-06 | Phase 3 | Complete |
+| CONT-08 | Phase 3 | Complete |
 | SEO-01 | Phase 4 | Pending |
 | SEO-02 | Phase 4 | Pending |
 | SEO-03 | Phase 4 | Pending |

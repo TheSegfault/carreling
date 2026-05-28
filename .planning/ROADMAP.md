@@ -85,7 +85,7 @@ Plans:
 **Wave 1** *(parallel)*
 
 - [x] 03-01-PLAN.md — lib/projects.ts + 10 SVG placeholders + Gallery.tsx (slider/tabs/pagination) + wire into page.tsx at #realisations
-- [ ] 03-02-PLAN.md — Contact.tsx (info blocks/WhatsApp/form/validation/Web3Forms/success) + .env.example + wire into page.tsx at #contact
+- [x] 03-02-PLAN.md — Contact.tsx (info blocks/WhatsApp/form/validation/Web3Forms/success) + .env.example + wire into page.tsx at #contact
 
 **Wave 2** *(blocked on Wave 1 completion)*
 
@@ -115,5 +115,5 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete    | 2026-05-27 |
 | 2. Static Sections | 2/2 | Complete    | 2026-05-27 |
-| 3. Interactive Sections | 1/3 | In Progress|  |
+| 3. Interactive Sections | 2/3 | In Progress|  |
 | 4. Production Wiring | 0/TBD | Not started | - |
