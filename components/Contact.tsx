@@ -125,6 +125,28 @@ export default function Contact() {
               </svg>
               WhatsApp
             </a>
+
+            <div style={{ marginTop: '32px' }}>
+              <div style={{
+                fontSize: '11px',
+                fontFamily: 'var(--font-mono)',
+                letterSpacing: '0.08em',
+                textTransform: 'uppercase',
+                color: 'var(--accent-soft)',
+                marginBottom: '10px',
+              }}>
+                Atelier
+              </div>
+              <iframe
+                src="https://maps.google.com/maps?q=Route+de+Corbaraye+1+1966+Ayent+Valais&hl=fr&output=embed"
+                title="Atelier — Route de Corbaraye 1, Ayent"
+                width="100%"
+                height={260}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                style={{ border: 0, borderRadius: 8, display: 'block' }}
+              />
+            </div>
           </div>
 
           <form className="form" onSubmit={handleSubmit} noValidate>
