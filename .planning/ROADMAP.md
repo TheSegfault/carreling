@@ -112,7 +112,7 @@ Plans:
 **Wave 1** *(parallel)*
 
 - [x] 04-01-PLAN.md — SEO metadata + JSON-LD in layout.tsx + favicon SVG + sitemap.ts + robots.ts + .env.example
-- [ ] 04-02-PLAN.md — /mentions-legales Server Component page (7 FR legal sections + Nav + Footer)
+- [x] 04-02-PLAN.md — /mentions-legales Server Component page (7 FR legal sections + Nav + Footer)
 
 **Wave 2** *(blocked on Wave 1 completion)*
 
@@ -125,4 +125,4 @@ Plans:
 | 1. Foundation | 2/2 | Complete    | 2026-05-27 |
 | 2. Static Sections | 2/2 | Complete    | 2026-05-27 |
 | 3. Interactive Sections | 3/3 | Complete    | 2026-05-28 |
-| 4. Production Wiring | 1/3 | In Progress|  |
+| 4. Production Wiring | 2/3 | In Progress|  |

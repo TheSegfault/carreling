@@ -63,7 +63,7 @@ Requirements for initial release. Each maps to roadmap phases. All are pixel-per
 
 ### Legal
 
-- [ ] **LEGAL-01**: Visitor can view a `/mentions-legales` page with French mentions légales + RGPD/privacy content carrying the business identity (template marked for legal review)
+- [x] **LEGAL-01**: Visitor can view a `/mentions-legales` page with French mentions légales + RGPD/privacy content carrying the business identity (template marked for legal review)
 
 ### Build
 
@@ -128,7 +128,7 @@ Which phases cover which requirements. Updated during roadmap creation.
 | SEO-03 | Phase 4 | Complete |
 | SEO-04 | Phase 4 | Complete |
 | CONT-07 | Phase 4 | Pending |
-| LEGAL-01 | Phase 4 | Pending |
+| LEGAL-01 | Phase 4 | Complete |
 | BUILD-02 | Phase 4 | Pending |
 
 **Coverage:**
