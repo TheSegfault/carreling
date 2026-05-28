@@ -125,4 +125,4 @@ Plans:
 | 1. Foundation | 2/2 | Complete    | 2026-05-27 |
 | 2. Static Sections | 2/2 | Complete    | 2026-05-27 |
 | 3. Interactive Sections | 3/3 | Complete    | 2026-05-28 |
-| 4. Production Wiring | 3/3 | Complete   | 2026-05-28 |
+| 4. Production Wiring | 3/3 | Complete    | 2026-05-28 |
