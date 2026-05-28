@@ -47,7 +47,7 @@ Requirements for initial release. Each maps to roadmap phases. All are pixel-per
 - [x] **CONT-04**: A successful submit replaces the form with the success screen (round terracotta check mark, serif title, short message)
 - [x] **CONT-05**: Form delivers the submission by email via Web3Forms (client-side POST, static-export compatible) with a honeypot field for spam
 - [x] **CONT-06**: Visitor can reach Maxime through a WhatsApp click-to-chat link (`wa.me/41787387983`)
-- [ ] **CONT-07**: Visitor sees a Google Maps embed of the atelier address in the contact section
+- [x] **CONT-07**: Visitor sees a Google Maps embed of the atelier address in the contact section
 - [x] **CONT-08**: Contact form reflows to a single column below 600px
 
 ### Footer
@@ -68,7 +68,7 @@ Requirements for initial release. Each maps to roadmap phases. All are pixel-per
 ### Build
 
 - [x] **BUILD-01**: `next build` produces a static export to `out/` with zero errors or warnings (`output: 'export'`, images unoptimized)
-- [ ] **BUILD-02**: The exported site runs with no server/runtime dependencies and passes a Lighthouse SEO/performance sanity check
+- [x] **BUILD-02**: The exported site runs with no server/runtime dependencies and passes a Lighthouse SEO/performance sanity check
 
 ## v2 Requirements
 
@@ -127,9 +127,9 @@ Which phases cover which requirements. Updated during roadmap creation.
 | SEO-02 | Phase 4 | Complete |
 | SEO-03 | Phase 4 | Complete |
 | SEO-04 | Phase 4 | Complete |
-| CONT-07 | Phase 4 | Pending |
+| CONT-07 | Phase 4 | Complete |
 | LEGAL-01 | Phase 4 | Complete |
-| BUILD-02 | Phase 4 | Pending |
+| BUILD-02 | Phase 4 | Complete |
 
 **Coverage:**
 - v1 requirements: 30 total
