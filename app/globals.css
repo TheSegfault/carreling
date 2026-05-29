@@ -125,7 +125,10 @@ section { position: relative; }
   position: relative;
 }
 .nav-links a:hover { color: var(--accent); }
-.nav-cta {
+/* Note: `.nav-links a` (0,1,1) outranks `.nav-cta` (0,1,0) on specificity,
+   so the CTA inherits --ink-2 instead of --white unless we match it
+   with at least equal specificity. `.nav-links a.nav-cta` = (0,2,1). */
+.nav-links a.nav-cta {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 11px 18px;
   background: var(--ink);
@@ -134,9 +137,9 @@ section { position: relative; }
   font-weight: 500;
   border-radius: 999px;
   white-space: nowrap;
-  transition: background 0.18s, transform 0.18s;
+  transition: background 0.18s, transform 0.18s, color 0.18s;
 }
-.nav-cta:hover { background: var(--accent); transform: translateY(-1px); }
+.nav-links a.nav-cta:hover { background: var(--accent); color: var(--white); transform: translateY(-1px); }
 
 @media (max-width: 800px) {
   .nav-links { gap: 18px; }
@@ -439,6 +442,9 @@ section { position: relative; }
 /* slider mode */
 .ba-frame.mode-slider .ba-img { position: absolute; inset: 0; }
 .ba-frame.mode-slider .ba-img-after { clip-path: inset(0 0 0 var(--split, 50%)); transition: clip-path 0.06s linear; }
+/* Kill the chase-the-cursor transition during continuous drag — restored on release for tap-to-set smoothness. */
+.ba-frame.mode-slider.dragging .ba-img-after { transition: none; }
+.ba-frame.mode-slider.dragging { cursor: ew-resize; }
 .ba-frame.mode-slider .ba-handle {
   position: absolute; top: 0; bottom: 0;
   left: var(--split, 50%);

@@ -1,56 +1,91 @@
 'use client';
 
-import { useState, useRef, useEffect, useCallback } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { PROJECTS, CATEGORIES, Project } from '@/lib/projects';
 
 export default function Gallery() {
   const [cat, setCat] = useState<string>('Tous');
   const [idx, setIdx] = useState<number>(0);
+  // `split` mirrors the committed (post-drag) value for aria + future renders.
+  // During an active drag we bypass React entirely and write `--split` to the
+  // DOM via the ref, so we don't pay a re-render per pointermove (~60Hz).
   const [split, setSplit] = useState<number>(50);
+
   const frameRef = useRef<HTMLDivElement>(null);
-  const dragging = useRef<boolean>(false);
+  const liveSplit = useRef<number>(50);
+  const rafId = useRef<number | null>(null);
+  const pendingSplit = useRef<number | null>(null);
 
   const filtered: Project[] = cat === 'Tous' ? PROJECTS : PROJECTS.filter(p => p.cat === cat);
   const project: Project = filtered[Math.min(idx, filtered.length - 1)] ?? PROJECTS[0];
 
+  // Reset to project 0 when category changes.
   useEffect(() => { setIdx(0); }, [cat]);
-  useEffect(() => { setSplit(50); }, [project.id]);
 
-  const onMove = useCallback((clientX: number) => {
-    if (!frameRef.current) return;
-    const r = frameRef.current.getBoundingClientRect();
-    const pct = ((clientX - r.left) / r.width) * 100;
-    setSplit(Math.max(0, Math.min(100, pct)));
-  }, []);
-
+  // Reset the split to 50% when the displayed project changes — both visually
+  // (DOM) and in state (aria-valuenow).
   useEffect(() => {
-    const move = (e: MouseEvent | TouchEvent) => {
-      if (!dragging.current) return;
-      const x = (e as TouchEvent).touches
-        ? (e as TouchEvent).touches[0].clientX
-        : (e as MouseEvent).clientX;
-      onMove(x);
-      if (e.cancelable && (e as TouchEvent).touches) e.preventDefault();
-    };
-    const up = () => { dragging.current = false; };
-    window.addEventListener('mousemove', move);
-    window.addEventListener('mouseup', up);
-    window.addEventListener('touchmove', move, { passive: false });
-    window.addEventListener('touchend', up);
-    return () => {
-      window.removeEventListener('mousemove', move);
-      window.removeEventListener('mouseup', up);
-      window.removeEventListener('touchmove', move);
-      window.removeEventListener('touchend', up);
-    };
-  }, [onMove]);
+    liveSplit.current = 50;
+    setSplit(50);
+    if (frameRef.current) {
+      frameRef.current.style.setProperty('--split', '50%');
+    }
+  }, [project.id]);
 
-  const onDown = (e: React.MouseEvent | React.TouchEvent) => {
-    dragging.current = true;
-    const x = (e as React.TouchEvent).touches
-      ? (e as React.TouchEvent).touches[0].clientX
-      : (e as React.MouseEvent).clientX;
-    onMove(x);
+  // Coalesce pointermove updates into one DOM write per animation frame.
+  // The CSS transition is disabled while `.dragging` is set, so each write
+  // lands instantly; rAF batching ensures we never write twice per frame.
+  const scheduleWrite = (pct: number) => {
+    const clamped = pct < 0 ? 0 : pct > 100 ? 100 : pct;
+    liveSplit.current = clamped;
+    pendingSplit.current = clamped;
+    if (rafId.current !== null) return;
+    rafId.current = requestAnimationFrame(() => {
+      rafId.current = null;
+      const v = pendingSplit.current;
+      pendingSplit.current = null;
+      if (v === null || !frameRef.current) return;
+      frameRef.current.style.setProperty('--split', v + '%');
+    });
+  };
+
+  const computeSplit = (clientX: number): number => {
+    const frame = frameRef.current;
+    if (!frame) return 50;
+    const r = frame.getBoundingClientRect();
+    if (r.width <= 0) return 50;
+    return ((clientX - r.left) / r.width) * 100;
+  };
+
+  const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    const frame = frameRef.current;
+    if (!frame) return;
+    // Only respond to primary button on mouse; touch/pen always pass through.
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    e.preventDefault();
+    try { e.currentTarget.setPointerCapture(e.pointerId); } catch {}
+    frame.classList.add('dragging');
+    scheduleWrite(computeSplit(e.clientX));
+  };
+
+  const onPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    const frame = frameRef.current;
+    if (!frame || !frame.classList.contains('dragging')) return;
+    scheduleWrite(computeSplit(e.clientX));
+  };
+
+  const endDrag = (e: React.PointerEvent<HTMLDivElement>) => {
+    const frame = frameRef.current;
+    if (!frame) return;
+    try { e.currentTarget.releasePointerCapture(e.pointerId); } catch {}
+    if (rafId.current !== null) {
+      cancelAnimationFrame(rafId.current);
+      rafId.current = null;
+    }
+    frame.classList.remove('dragging');
+    // Commit the live value to React state so aria-valuenow stays in sync
+    // and a later re-render (e.g. tab change) sees the right starting point.
+    setSplit(Math.round(liveSplit.current));
   };
 
   const prev = () => setIdx(i => (i - 1 + filtered.length) % filtered.length);
@@ -87,7 +122,20 @@ export default function Gallery() {
           <div
             className="ba-frame mode-slider"
             ref={frameRef}
-            style={{ '--split': `${split}%` } as React.CSSProperties}
+            // `--split` is omitted here on purpose: imperative writes drive it
+            // during interaction. The CSS fallback `var(--split, 50%)` handles
+            // the initial render. `touchAction: none` stops the browser from
+            // swallowing horizontal touches as scrolls.
+            style={{ touchAction: 'none' } as React.CSSProperties}
+            onPointerDown={onPointerDown}
+            onPointerMove={onPointerMove}
+            onPointerUp={endDrag}
+            onPointerCancel={endDrag}
+            role="slider"
+            aria-valuenow={split}
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-label="Glisser pour comparer avant et après"
           >
             <span className="ba-label left">Avant</span>
             <span className="ba-label right">{'Après'}</span>
@@ -97,6 +145,7 @@ export default function Gallery() {
                 alt={`Avant — ${project.title}`}
                 width={800}
                 height={500}
+                draggable={false}
               />
             </div>
             <div className="ba-img ba-img-after">
@@ -105,17 +154,11 @@ export default function Gallery() {
                 alt={`Après — ${project.title}`}
                 width={800}
                 height={500}
+                draggable={false}
               />
             </div>
             <div className="ba-handle" aria-hidden="true" />
-            <div
-              className="ba-knob"
-              onMouseDown={onDown}
-              onTouchStart={onDown}
-              role="slider"
-              aria-valuenow={Math.round(split)}
-              aria-label="Glisser pour comparer"
-            />
+            <div className="ba-knob" aria-hidden="true" />
           </div>
 
           <div className="ba-info-card">
