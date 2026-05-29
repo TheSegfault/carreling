@@ -32,7 +32,7 @@ export default function Hero() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/hero-portrait.svg"
-                alt="Maxime Maret, carreleur"
+                alt="Mosaïque de carrelage en palette terre — Maxime Maret Carrelage Sàrl"
                 width={400}
                 height={500}
               />

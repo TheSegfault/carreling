@@ -1,6 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
-  <rect width="400" height="500" fill="#DCD2C1"/>
-  <circle cx="200" cy="185" r="72" fill="#B8553A" opacity="0.35"/>
-  <ellipse cx="200" cy="360" rx="120" ry="90" fill="#B8553A" opacity="0.2"/>
-  <text x="200" y="490" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#6B5F52" letter-spacing="3">MAXIME</text>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mosaïque de carrelage — palette Terre">
+  <!--
+    Hero placeholder for Maxime Maret Carrelage.
+    Composition: 5×6 grid of large tiles (Terre palette) on an ink-coloured grout,
+    one 4×4 zellige feature inset (R2/C2) for hand-laid craftsmanship signal,
+    one ink "void" tile (R5/C2) for negative-space rest.
+    Swap this file for a real photo (same path, same 4:5 ratio) when available.
+  -->
+  <defs>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF8F2" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#FBF8F2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="vignette" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F1A15" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#1F1A15" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Grout (ink) -->
+  <rect width="800" height="1000" fill="#1F1A15"/>
+
+  <!-- ─────────────── Tile grid (5 × 6) ─────────────── -->
+  <g>
+    <!-- Row 0 -->
+    <rect x="4"   y="4"   width="156" height="162" fill="#B8553A"/>
+    <rect x="163" y="4"   width="156" height="162" fill="#FBF8F2"/>
+    <rect x="322" y="4"   width="156" height="162" fill="#B8553A"/>
+    <rect x="481" y="4"   width="156" height="162" fill="#6B5F52"/>
+    <rect x="640" y="4"   width="156" height="162" fill="#B8553A"/>
+
+    <!-- Row 1 -->
+    <rect x="4"   y="169" width="156" height="162" fill="#FBF8F2"/>
+    <rect x="163" y="169" width="156" height="162" fill="#8E3F2A"/>
+    <rect x="322" y="169" width="156" height="162" fill="#DCD2C1"/>
+    <rect x="481" y="169" width="156" height="162" fill="#FBF8F2"/>
+    <rect x="640" y="169" width="156" height="162" fill="#8E3F2A"/>
+
+    <!-- Row 2 (feature mosaic at col 2) -->
+    <rect x="4"   y="334" width="156" height="162" fill="#B8553A"/>
+    <rect x="163" y="334" width="156" height="162" fill="#6B5F52"/>
+    <!-- Feature tile background -->
+    <rect x="322" y="334" width="156" height="162" fill="#1F1A15"/>
+    <!-- Feature 4×4 zellige inset -->
+    <g>
+      <rect x="323" y="336" width="38" height="39" fill="#B8553A"/>
+      <rect x="362" y="336" width="38" height="39" fill="#FBF8F2"/>
+      <rect x="401" y="336" width="38" height="39" fill="#8E3F2A"/>
+      <rect x="440" y="336" width="37" height="39" fill="#E9C9BC"/>
+
+      <rect x="323" y="376" width="38" height="39" fill="#FBF8F2"/>
+      <rect x="362" y="376" width="38" height="39" fill="#5A6450"/>
+      <rect x="401" y="376" width="38" height="39" fill="#B8553A"/>
+      <rect x="440" y="376" width="37" height="39" fill="#FBF8F2"/>
+
+      <rect x="323" y="416" width="38" height="39" fill="#8E3F2A"/>
+      <rect x="362" y="416" width="38" height="39" fill="#FBF8F2"/>
+      <rect x="401" y="416" width="38" height="39" fill="#E9C9BC"/>
+      <rect x="440" y="416" width="37" height="39" fill="#6B5F52"/>
+
+      <rect x="323" y="456" width="38" height="38" fill="#FBF8F2"/>
+      <rect x="362" y="456" width="38" height="38" fill="#B8553A"/>
+      <rect x="401" y="456" width="38" height="38" fill="#8E3F2A"/>
+      <rect x="440" y="456" width="37" height="38" fill="#FBF8F2"/>
+    </g>
+    <rect x="481" y="334" width="156" height="162" fill="#FBF8F2"/>
+    <rect x="640" y="334" width="156" height="162" fill="#8E3F2A"/>
+
+    <!-- Row 3 -->
+    <rect x="4"   y="499" width="156" height="162" fill="#8E3F2A"/>
+    <rect x="163" y="499" width="156" height="162" fill="#FBF8F2"/>
+    <rect x="322" y="499" width="156" height="162" fill="#B8553A"/>
+    <rect x="481" y="499" width="156" height="162" fill="#DCD2C1"/>
+    <rect x="640" y="499" width="156" height="162" fill="#5A6450"/>
+
+    <!-- Row 4 -->
+    <rect x="4"   y="664" width="156" height="162" fill="#6B5F52"/>
+    <rect x="163" y="664" width="156" height="162" fill="#B8553A"/>
+    <rect x="322" y="664" width="156" height="162" fill="#FBF8F2"/>
+    <rect x="481" y="664" width="156" height="162" fill="#8E3F2A"/>
+    <rect x="640" y="664" width="156" height="162" fill="#B8553A"/>
+
+    <!-- Row 5 -->
+    <rect x="4"   y="829" width="156" height="167" fill="#B8553A"/>
+    <rect x="163" y="829" width="156" height="167" fill="#FBF8F2"/>
+    <!-- Ink "void" tile — negative space -->
+    <rect x="322" y="829" width="156" height="167" fill="#1F1A15"/>
+    <rect x="481" y="829" width="156" height="167" fill="#B8553A"/>
+    <rect x="640" y="829" width="156" height="167" fill="#FBF8F2"/>
+  </g>
+
+  <!-- Soft cream sheen from top-left -->
+  <rect width="800" height="1000" fill="url(#sheen)" pointer-events="none"/>
+  <!-- Bottom vignette -->
+  <rect width="800" height="1000" fill="url(#vignette)" pointer-events="none"/>
 </svg>
